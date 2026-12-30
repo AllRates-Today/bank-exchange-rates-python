@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bank-exchange-rates"
+version = "1.0.0"
+description = "Bank exchange rates API for Python: live buy and sell rates from 1,223 commercial banks in 124 countries (TT, cash and card boards), with spread and the official central bank rate. Zero dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{name = "AllRatesToday", email = "info@allratestoday.com"}]
+keywords = [
+    "bank exchange rates", "bank rates", "exchange rate api", "exchange-rates", "buy sell rates",
+    "tt rate", "telegraphic transfer rate", "cash exchange rate", "remittance", "currency", "forex", "fx",
+    "sbi exchange rate", "hsbc exchange rate", "dbs exchange rate", "allratestoday",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://allratestoday.com/bank-exchange-rate-api/"
+Documentation = "https://allratestoday.com/docs#bank-rates"
+"Bank codes" = "https://allratestoday.com/bank-exchange-rate-api/bank-codes/"
+Repository = "https://github.com/AllRates-Today/bank-exchange-rates-python"
+Issues = "https://github.com/AllRates-Today/bank-exchange-rates-python/issues"
+
+[tool.setuptools]
+packages = ["bank_exchange_rates"]
+
+[tool.setuptools.package-data]
+bank_exchange_rates = ["py.typed", "catalog.json"]
