@@ -136,11 +136,11 @@ class BankExchangeRates:
             except ValueError:
                 body = text
             detail = (body.get("error") or body.get("message")) if isinstance(body, dict) else None
-            raise BankExchangeRatesError(f"HTTP {e.code}: {detail or e.reason}", e.code, body) from e
+            raise BankExchangeRatesError(f"HTTP {e.code}: {detail or e.reason}", e.code, body) from None
         except urllib.error.URLError as e:
-            raise BankExchangeRatesError(f"Request failed: {e.reason}") from e
+            raise BankExchangeRatesError(f"Request failed: {e.reason}") from None
         except (OSError, ValueError) as e:
-            raise BankExchangeRatesError(f"Request failed: {e}") from e
+            raise BankExchangeRatesError(f"Request failed: {e}") from None
 
 
 def _cc(v: str) -> str:
