@@ -245,3 +245,5 @@ except BankExchangeRatesError as err:
 ## 📜 License
 
 MIT for this code. Free plan use of the rates needs a visible link to [allratestoday.com](https://allratestoday.com); paid plans need no link. Public display needs a paid plan. AllRatesToday is not affiliated with the banks listed.
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
