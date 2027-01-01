@@ -17,7 +17,7 @@ Bank codes: https://allratestoday.com/bank-exchange-rate-api/bank-codes/
 from .catalog import BANK_COUNT, COUNTRY_COUNT, banks, countries, country, find_banks
 from .client import BankExchangeRates, BankExchangeRatesError
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = [
     "BankExchangeRates",
